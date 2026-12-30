@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>خزانة | المكتبة العامة</title>
+<meta name="description" content="ابحث في الرفوف واحجز كتابك وتابع إعاراتك.">
+<meta name="theme-color" content="#24483E">
+<meta property="og:title" content="خزانة | المكتبة العامة">
+<meta property="og:description" content="ابحث في الرفوف واحجز كتابك وتابع إعاراتك.">
+<link rel="icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap">
+<link rel="stylesheet" href="base.css">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="desk">
+  <h1>خزانة</h1>
+  <form id="search" role="search"><label><span class="sr">ابحث في الرفوف</span><input name="q" type="search" placeholder="كتاب أو مؤلف، مثل: الجاحظ" autocomplete="off" maxlength="60"></label></form>
+  <div class="subjects" role="group" aria-label="الموضوع"></div>
+</header>
+<main>
+  <div class="case" aria-label="الرفوف"></div>
+  <p class="count" role="status"></p>
+  <section class="mine"><h2>كتبي</h2><div class="loans"></div></section>
+</main>
+<dialog class="book"></dialog>
+<footer class="notice">
+  <p>موقع تجريبي من أعمال <a href="https://eai24052-sketch.github.io/cv/">مالك الاشتر مازن</a>، لا يمثل أي جهة رسمية. البيانات افتراضية وتتجدد يومياً، فلا تكتب معلومات شخصية حقيقية.</p>
+  <p><a href="/staff">دخول الموظفين</a> · <a href="https://github.com/eai24052-sketch/khizana">الكود على GitHub</a></p>
+</footer>
+</body>
+</html>
